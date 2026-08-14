@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ogwash Kitchen - Fresh Meals, Healthy Choices</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <i class="fas fa-utensils"></i>
+                Ogwash Kitchen
+            </div>
+            
+            <!-- Hamburger Menu Icon -->
+            <div class="hamburger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <!-- Navigation Menu -->
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#menu" class="nav-link">Menu</a></li>
+                <li class="nav-item"><a href="#why-choose" class="nav-link">Why Choose Us</a></li>
+                <li class="nav-item"><a href="#schedule" class="nav-link">Break Schedule</a></li>
+                <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="#location" class="nav-link">Location</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-headline">Fresh Meals, Healthy Choices</h1>
+            <p class="hero-subheadline">Serving delicious meals, snacks, soups, and refreshments to all customers and visitors.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('menu').scrollIntoView({behavior: 'smooth'})">View Menu</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('location').scrollIntoView({behavior: 'smooth'})">Find Us</button>
+            </div>
+        </div>
+        <img src="images/hero-food.jpg" alt="Ogwash Kitchen" class="hero-image">
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Ogwash Kitchen</h2>
+            <div class="about-content">
+                <p>Ogwash Kitchen is a trusted food service center located in Delta State. We provide healthy, affordable, and freshly prepared meals, snacks, soups, and beverages for all our valued customers and visitors.</p>
+                <p>With a commitment to quality and excellence, we ensure that every meal served meets the highest standards of taste, nutrition, and hygiene. Our team works tirelessly to bring you the best culinary experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose" class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-fire"></i>
+                    <h3>Freshly Prepared Meals</h3>
+                    <p>Cooked fresh daily with the finest ingredients</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Healthy Food Options</h3>
+                    <p>Nutritious meals designed for your wellbeing</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-tag"></i>
+                    <h3>Affordable Prices</h3>
+                    <p>Quality meals at prices everyone can afford</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Convenient Location</h3>
+                    <p>Easily accessible for your convenience</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-smile"></i>
+                    <h3>Friendly Service</h3>
+                    <p>Our courteous staff ensures your satisfaction</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-bowl-food"></i>
+                    <h3>Variety of Nigerian Dishes</h3>
+                    <p>Traditional flavors with modern preparation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Today's Special Section -->
+    <section class="todays-special">
+        <div class="container">
+            <h2 class="section-title">Today's Special</h2>
+            <div class="special-carousel">
+                <div class="special-item">
+                    <i class="fas fa-star"></i>
+                    <p id="special-text">Jollof Rice & Fried Chicken</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            
+            <!-- Menu Filters -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="main-meals">Main Meals</button>
+                <button class="filter-btn" data-filter="soups">Soups</button>
+                <button class="filter-btn" data-filter="swallows">Swallows</button>
+                <button class="filter-btn" data-filter="proteins">Proteins</button>
+                <button class="filter-btn" data-filter="sides">Sides</button>
+                <button class="filter-btn" data-filter="snacks">Snacks</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+
+            <!-- Menu Items Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Main Meals -->
+                <div class="menu-card" data-category="main-meals">
+                    <img src="images/rice-stew.jpg" alt="Rice and Stew">
+                    <h3>Rice and Stew</h3>
+                    <p>Fluffy white rice with rich tomato-based stew</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="main-meals">
+                    <img src="images/jollof-rice.jpg" alt="Jollof Rice">
+                    <h3>Jollof Rice</h3>
+                    <p>Aromatic and delicious Nigerian jollof rice</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="main-meals">
+                    <img src="images/porridge-beans.jpg" alt="Porridge Beans">
+                    <h3>Porridge Beans</h3>
+                    <p>Creamy beans porridge with pepper and spices</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="main-meals">
+                    <img src="images/white-beans.jpg" alt="White Beans">
+                    <h3>White Beans</h3>
+                    <p>Tender white beans in savory sauce</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="main-meals">
+                    <img src="images/indomie.jpg" alt="Indomie">
+                    <h3>Indomie</h3>
+                    <p>Popular instant noodles prepared deliciously</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+
+                <!-- Soups -->
+                <div class="menu-card" data-category="soups">
+                    <img src="images/egusi-soup.jpg" alt="Egusi Soup">
+                    <h3>Egusi Soup</h3>
+                    <p>Traditional melon seed soup with vegetables</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="soups">
+                    <img src="images/ogbono-soup.jpg" alt="Ogbono Soup">
+                    <h3>Ogbono Soup</h3>
+                    <p>Smooth draw soup made from ogbono seeds</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="soups">
+                    <img src="images/afang-soup.jpg" alt="Afang Soup">
+                    <h3>Afang Soup</h3>
+                    <p>Nutritious soup with leafy greens and spices</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="soups">
+                    <img src="images/vegetable-soup.jpg" alt="Vegetable Soup">
+                    <h3>Vegetable Soup</h3>
+                    <p>Healthy vegetable-based soup with broth</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="soups">
+                    <img src="images/oha-soup.jpg" alt="Oha Soup">
+                    <h3>Oha Soup</h3>
+                    <p>Premium soup made with oha leaves</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+
+                <!-- Swallows -->
+                <div class="menu-card" data-category="swallows">
+                    <img src="images/semo.jpg" alt="Semo">
+                    <h3>Semo</h3>
+                    <p>Smooth and filling semolina swallow</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="swallows">
+                    <img src="images/eba.jpg" alt="Eba">
+                    <h3>Eba</h3>
+                    <p>Classic cassava flour swallow</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="swallows">
+                    <img src="images/fufu.jpg" alt="Fufu">
+                    <h3>Fufu</h3>
+                    <p>Traditional pounded yam-style fufu</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+
+                <!-- Proteins -->
+                <div class="menu-card" data-category="proteins">
+                    <img src="images/fried-beef.jpg" alt="Fried Beef">
+                    <h3>Fried Beef</h3>
+                    <p>Crispy and juicy fried beef portions</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="proteins">
+                    <img src="images/fried-chicken.jpg" alt="Fried Chicken">
+                    <h3>Fried Chicken</h3>
+                    <p>Golden, crispy fried chicken pieces</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="proteins">
+                    <img src="images/kpomo.jpg" alt="Kpomo">
+                    <h3>Kpomo</h3>
+                    <p>Tender fried kpomo (beef skin)</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="proteins">
+                    <img src="images/boiled-egg.jpg" alt="Boiled Egg">
+                    <h3>Boiled Egg</h3>
+                    <p>Fresh, perfectly boiled eggs</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+
+                <!-- Sides -->
+                <div class="menu-card" data-category="sides">
+                    <img src="images/salad.jpg" alt="Salad">
+                    <h3>Salad</h3>
+                    <p>Fresh vegetable salad with dressing</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="sides">
+                    <img src="images/fried-plantain.jpg" alt="Fried Plantain">
+                    <h3>Fried Plantain</h3>
+                    <p>Golden fried plantain slices</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="sides">
+                    <img src="images/toasted-bread.jpg" alt="Toasted Bread">
+                    <h3>Toasted Bread</h3>
+                    <p>Crispy toasted bread slices</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+
+                <!-- Snacks -->
+                <div class="menu-card" data-category="snacks">
+                    <img src="images/doughnut.jpg" alt="Doughnut">
+                    <h3>Doughnut</h3>
+                    <p>Soft and delicious glazed doughnuts</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="snacks">
+                    <img src="images/chin-chin.jpg" alt="Chin Chin">
+                    <h3>Chin Chin</h3>
+                    <p>Crispy and tasty chin chin snack</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="snacks">
+                    <img src="images/egg-roll.jpg" alt="Egg Roll">
+                    <h3>Egg Roll</h3>
+                    <p>Savory egg-filled pastry rolls</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="snacks">
+                    <img src="images/buns.jpg" alt="Buns">
+                    <h3>Buns</h3>
+                    <p>Soft and fresh bread buns</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-card" data-category="drinks">
+                    <img src="images/soft-drink.jpg" alt="Soft Drinks">
+                    <h3>Soft Drinks</h3>
+                    <p>Variety of refreshing soft drinks</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="drinks">
+                    <img src="images/bottle-water.jpg" alt="Bottle Water">
+                    <h3>Bottle Water</h3>
+                    <p>Pure, clean bottled drinking water</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+                <div class="menu-card" data-category="drinks">
+                    <img src="images/pure-water.jpg" alt="Pure Water">
+                    <h3>Pure Water</h3>
+                    <p>Fresh pure water sachets</p>
+                    <p class="price">₦1,000 - ₦2,000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Favorites Section -->
+    <section class="customer-favorites">
+        <div class="container">
+            <h2 class="section-title">Customer Favorites</h2>
+            <div class="favorites-grid">
+                <div class="favorite-card">
+                    <img src="images/combo1.jpg" alt="Jollof Rice Combo">
+                    <h3>Jollof Rice + Fried Chicken + Plantain</h3>
+                    <p>The ultimate combination for a satisfying meal</p>
+                    <p class="price">₦3,500 - ₦5,000</p>
+                </div>
+                <div class="favorite-card">
+                    <img src="images/combo2.jpg" alt="Rice and Stew Combo">
+                    <h3>Rice and Stew + Salad + Fried Beef</h3>
+                    <p>A balanced meal with all essentials</p>
+                    <p class="price">₦3,500 - ₦5,000</p>
+                </div>
+                <div class="favorite-card">
+                    <img src="images/combo3.jpg" alt="Egusi Soup Combo">
+                    <h3>Egusi Soup + Eba + Kpomo</h3>
+                    <p>Traditional flavors in perfect harmony</p>
+                    <p class="price">₦3,500 - ₦5,000</p>
+                </div>
+                <div class="favorite-card">
+                    <img src="images/combo4.jpg" alt="Porridge Beans Combo">
+                    <h3>Porridge Beans + Fried Plantain</h3>
+                    <p>A hearty and nutritious combination</p>
+                    <p class="price">₦2,500 - ₦3,500</p>
+                </div>
+                <div class="favorite-card">
+                    <img src="images/combo5.jpg" alt="Indomie Combo">
+                    <h3>Indomie + Boiled Egg + Soft Drink</h3>
+                    <p>Quick, delicious, and refreshing</p>
+                    <p class="price">₦2,000 - ₦3,000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Break Schedule Section -->
+    <section id="schedule" class="break-schedule">
+        <div class="container">
+            <h2 class="section-title">Visit During Break Periods</h2>
+            <div class="schedule-grid">
+                <div class="schedule-card">
+                    <i class="fas fa-sun"></i>
+                    <h3>Breakfast Break</h3>
+                    <p class="time">8:00 AM - 9:00 AM</p>
+                </div>
+                <div class="schedule-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Lunch Break</h3>
+                    <p class="time">2:00 PM - 3:00 PM</p>
+                </div>
+                <div class="schedule-card">
+                    <i class="fas fa-moon"></i>
+                    <h3>Dinner Break</h3>
+                    <p class="time">6:00 PM - 8:00 PM</p>
+                </div>
+            </div>
+            <p class="schedule-note">Take a break and enjoy healthy, delicious meals at Ogwash Kitchen during designated break periods.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                <img src="images/gallery1.jpg" alt="Gallery Image 1">
+                <img src="images/gallery2.jpg" alt="Gallery Image 2">
+                <img src="images/gallery3.jpg" alt="Gallery Image 3">
+                <img src="images/gallery4.jpg" alt="Gallery Image 4">
+                <img src="images/gallery5.jpg" alt="Gallery Image 5">
+                <img src="images/gallery6.jpg" alt="Gallery Image 6">
+                <img src="images/gallery7.jpg" alt="Gallery Image 7">
+                <img src="images/gallery8.jpg" alt="Gallery Image 8">
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <h2 class="section-title">Find Us</h2>
+            <div class="location-content">
+                <div class="address-card">
+                    <i class="fas fa-map-pin"></i>
+                    <h3>Our Location</h3>
+                    <p>Ogwash Kitchen</p>
+                    <p>Delta State, Nigeria</p>
+                    <a href="https://maps.app.goo.gl/7qnJhQmHTuVignJ77" target="_blank" class="btn btn-primary">Open in Google Maps</a>
+                </div>
+                <div class="map-container">
+                    <!-- Google Maps iframe placeholder -->
+                    <!-- Replace the src URL with your actual Google Maps embed code -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3967.0350115411236!2d6.734343!3d6.734344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1043938fa0000001%3A0x1d5f4b5e8e8e8e8e!2sOgwash%20Kitchen!5e0!3m2!1sen!2sng!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Location</h3>
+                    <p>Ogwash Kitchen</p>
+                    <p>Delta State, Nigeria</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Operating Hours</h3>
+                    <p>Breakfast: 8:00 AM - 9:00 AM</p>
+                    <p>Lunch: 2:00 PM - 3:00 PM</p>
+                    <p>Dinner: 6:00 PM - 8:00 PM</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Contact Information</h3>
+                    <p>Call us for inquiries</p>
+                    <p>Email: info@ogwash.com</p>
+                </div>
+            </div>
+            <div class="contact-buttons">
+                <button class="btn btn-primary">Contact Kitchen</button>
+                <a href="https://maps.app.goo.gl/7qnJhQmHTuVignJ77" target="_blank" class="btn btn-secondary">Open Google Maps</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <h3>Ogwash Kitchen</h3>
+                <p class="tagline">Fresh Meals. Healthy Choices. Great Service.</p>
+            </div>
+            <p class="copyright">© 2026 Ogwash Kitchen. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
